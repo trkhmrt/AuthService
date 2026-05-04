@@ -13,6 +13,7 @@ public final class UserMapper {
         return UserResponse.builder()
                 .userId(user.getUserId())
                 .email(user.getEmail())
+                .dateOfBirth(user.getDateOfBirth())
                 .firstName(user.getFirstName())
                 .familyName(user.getLastName())
                 .phoneNumber(user.getPhoneNumber())

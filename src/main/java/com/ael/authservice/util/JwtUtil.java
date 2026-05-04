@@ -89,6 +89,12 @@ public class JwtUtil {
         claims.put("firstName", user.getFirstName());
         claims.put("lastName", user.getFamilyName());
         claims.put("tokenType", "ACCESS_TOKEN");
+        if (user.getEmail() != null && !user.getEmail().isBlank()) {
+            claims.put("email", user.getEmail());
+        }
+        if (user.getDateOfBirth() != null) {
+            claims.put("birth_date", user.getDateOfBirth().toString());
+        }
         if (user.getRoleCode() != null && !user.getRoleCode().isBlank()) {
             claims.put("role", user.getRoleCode());
         }

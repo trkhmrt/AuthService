@@ -33,10 +33,10 @@ spring:
     restart:
       enabled: true
   datasource:
-    url: jdbc:postgresql://195.85.207.153:5432/algorycodedb
-    username: postgres
+    url: jdbc:mysql://195.85.207.153:3306/algorycodedb
+    username: algorycode
     password: algorycode1.
-    driver-class-name: org.postgresql.Driver
+    driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     show-sql: true
     hibernate:

@@ -1,5 +1,6 @@
 package com.ael.authservice.dto.response;
 
+import java.time.LocalDate;
 import java.util.List;
 import lombok.Builder;
 import lombok.Data;
@@ -11,6 +12,7 @@ public class UserResponse {
     private String firstName;
     private String familyName;
     private String email;
+    private LocalDate dateOfBirth;
     private String phoneNumber;
     private boolean isTwoFactorEnabled;
 
